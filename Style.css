@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap');
 
-/* ===== Базові стилі ===== */
 body {
     font-family: 'Open Sans', sans-serif;
     margin: 20px 40px;
@@ -9,14 +8,12 @@ body {
     background-color: #ffffff;
 }
 
-/* ===== Шрифти заголовків ===== */
 h1, h2, h3, h4, h5, h6 {
     font-family: 'Merriweather', serif;
     color: #334155;
     text-align: center;
 }
 
-/* ===== Горизонтальне меню ===== */
 nav {
     background-color: #334155;
     padding: 10px 20px;
@@ -53,7 +50,6 @@ nav ul li a:hover {
     background-color: rgba(255,255,255,0.2);
 }
 
-/* ===== Секція 1 (підзаголовок) — по центру + більший шрифт ===== */
 .subtitle {
     text-align: center;
     font-size: 1.1rem;
@@ -61,7 +57,6 @@ nav ul li a:hover {
     margin: 4px 0;
 }
 
-/* ===== Таблиця — по центру + "зебра" + border collapse ===== */
 table {
     border-collapse: collapse;
     margin: 0 auto;
@@ -89,7 +84,6 @@ table tbody tr:nth-child(even) {
     background-color: #F8FAFC;
 }
 
-/* ===== Зображення — по центру ===== */
 img {
     display: block;
     margin: 0 auto;
@@ -97,7 +91,6 @@ img {
     height: auto;
 }
 
-/* ===== Списки — без нумерації/маркерів ===== */
 ul, ol {
     list-style-type: none;
     padding-left: 20px;
